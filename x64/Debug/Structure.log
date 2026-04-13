@@ -1,0 +1,3 @@
+﻿  Structure.cpp
+C:\Users\kiril\source\repos\Structure\Structure\Structure.cpp(68,6): warning C4326: возвращаемый тип "main" должен быть "int", а не "void"
+LINK : fatal error LNK1168: не удается открыть C:\Users\kiril\source\repos\Structure\x64\Debug\Structure.exe для записи
